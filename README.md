@@ -10,70 +10,89 @@
 
 ---
 
-## Page-by-Page Visual Walkthrough (Full Page + Screen Size)
+## Page-by-Page Visual Walkthrough (Full Page & Screen Size — Side by Side)
 
-Every page below shows the **Full-Page Capture** first (complete vertical scroll from header to footer), followed by the **Desktop Screen-Size Capture (`1440×900`)**.
+> Click any preview below to view the full-resolution `1440px` PNG.
 
 ### 1. Storefront Home (`/`)
 Editorial jewellery hero with collage imagery, category bubble shortcuts, Women/Men audience splits, bestsellers & new arrivals carousels, *Shop the look* editorial cards, *On offer* grid with `PLATE10` promo ticker, *As worn* gallery, and verified buyer reviews.
 
-**Full Page (`1440×6397`):**
-![Zari Studio Home Full Page](docs/screenshots/home-full.png)
-
-**Screen Size (`1440×900`):**
-![Zari Studio Home Screen Size](docs/screenshots/home-screen.png)
+<table>
+  <tr>
+    <th align="center">Full Page (1440×6397)</th>
+    <th align="center">Screen Size (1440×900)</th>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><img src="docs/screenshots/home-full.png" alt="Zari Studio Home Full Page" width="220" /></td>
+    <td align="center" valign="top"><img src="docs/screenshots/home-screen.png" alt="Zari Studio Home Screen Size" width="420" /></td>
+  </tr>
+</table>
 
 ---
 
 ### 2. All Jewellery Catalog (`/products`)
 30-piece jewellery catalog featuring audience quick-tabs (`All`, `Women`, `Men`), keyword search, department/house/sort dropdowns, price filters, discount badges, and quick *Add to bag* actions.
 
-**Full Page (`1440×4451`):**
-![Zari Studio Catalog Full Page](docs/screenshots/catalog-full.png)
-
-**Screen Size (`1440×900`):**
-![Zari Studio Catalog Screen Size](docs/screenshots/catalog-screen.png)
+<table>
+  <tr>
+    <th align="center">Full Page (1440×4451)</th>
+    <th align="center">Screen Size (1440×900)</th>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><img src="docs/screenshots/catalog-full.png" alt="Zari Studio Catalog Full Page" width="220" /></td>
+    <td align="center" valign="top"><img src="docs/screenshots/catalog-screen.png" alt="Zari Studio Catalog Screen Size" width="420" /></td>
+  </tr>
+</table>
 
 ---
 
 ### 3. Product Detail with Finish & Size Variants (`/product/aqua-ring`)
 Interactive finish swatch selector (*Silver plate* / *Gold plate*), ring size picker (`12`, `14`, `16`, `18`), transparent metal & micron-plating specs, 7-day return policy, reviews, and *More in Rings* / *Similar products* grids.
 
-**Full Page (`1440×4106`):**
-![Zari Studio Product Detail Full Page](docs/screenshots/product-detail.png)
-
-**Screen Size (`1440×900`):**
-![Zari Studio Product Detail Screen Size](docs/screenshots/product-detail-screen.png)
+<table>
+  <tr>
+    <th align="center">Full Page (1440×4106)</th>
+    <th align="center">Screen Size (1440×900)</th>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><img src="docs/screenshots/product-detail.png" alt="Zari Studio Product Detail Full Page" width="220" /></td>
+    <td align="center" valign="top"><img src="docs/screenshots/product-detail-screen.png" alt="Zari Studio Product Detail Screen Size" width="420" /></td>
+  </tr>
+</table>
 
 ---
 
 ### 4. Curated Collections (`/collections`)
 Curated jewellery edits (*Wedding guest*, *Daily gold plate*, etc.) organized for occasion-based browsing.
 
-**Full Page (`1440×1559`):**
-![Zari Studio Collections Full Page](docs/screenshots/collections-full.png)
-
-**Screen Size (`1440×900`):**
-![Zari Studio Collections Screen Size](docs/screenshots/collections-screen.png)
-
----
-
-### 5. Admin Dashboard (`/admin`)
-Store KPIs (revenue, orders, pending orders, customers, inquiries, reviews), recent order tracker, and full CMS sidebar.
-
-**Screen Size (`1440×900`):**
-![Zari Studio Admin Dashboard](docs/screenshots/admin-dashboard.png)
+<table>
+  <tr>
+    <th align="center">Full Page (1440×1559)</th>
+    <th align="center">Screen Size (1440×900)</th>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><img src="docs/screenshots/collections-full.png" alt="Zari Studio Collections Full Page" width="280" /></td>
+    <td align="center" valign="top"><img src="docs/screenshots/collections-screen.png" alt="Zari Studio Collections Screen Size" width="420" /></td>
+  </tr>
+</table>
 
 ---
 
-### 6. Admin Product Management (`/admin/products`)
-Manage plated-jewellery SKUs, variant pricing, stock levels, categories, and discounts from one centralized table.
+### 5. Admin Panel (`/admin` & `/admin/products`)
+Store KPIs (revenue, orders, pending orders, customers, inquiries, reviews), recent order tracker, and centralized SKU/variant inventory table.
 
-**Full Page (`1440×1171`):**
-![Zari Studio Admin Products Full Page](docs/screenshots/admin-products-full.png)
-
-**Screen Size (`1440×900`):**
-![Zari Studio Admin Products Screen Size](docs/screenshots/admin-products-screen.png)
+<table>
+  <tr>
+    <th align="center">Admin Dashboard (1440×900)</th>
+    <th align="center">Admin Products Full (1440×1171)</th>
+    <th align="center">Admin Products Screen (1440×900)</th>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><img src="docs/screenshots/admin-dashboard.png" alt="Zari Studio Admin Dashboard" width="280" /></td>
+    <td align="center" valign="top"><img src="docs/screenshots/admin-products-full.png" alt="Zari Studio Admin Products Full" width="240" /></td>
+    <td align="center" valign="top"><img src="docs/screenshots/admin-products-screen.png" alt="Zari Studio Admin Products Screen" width="280" /></td>
+  </tr>
+</table>
 
 ---
 
