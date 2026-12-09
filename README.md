@@ -10,51 +10,78 @@
 
 ---
 
-## Screenshots
+## Page-by-Page Visual Walkthrough (Full Page + Screen Size)
 
-### Storefront Hero (Desktop Screen)
-![Zari Studio Hero Screen](docs/screenshots/home-screen.png)
+Every page below shows the **Full-Page Capture** first (complete vertical scroll from header to footer), followed by the **Desktop Screen-Size Capture (`1440×900`)**.
 
-### Jewellery Catalog & Filters (Desktop Screen)
-![Zari Studio Catalog Screen](docs/screenshots/catalog-screen.png)
+### 1. Storefront Home (`/`)
+Editorial jewellery hero with collage imagery, category bubble shortcuts, Women/Men audience splits, bestsellers & new arrivals carousels, *Shop the look* editorial cards, *On offer* grid with `PLATE10` promo ticker, *As worn* gallery, and verified buyer reviews.
 
-### Admin Dashboard (`/admin`)
+**Full Page (`1440×6397`):**
+![Zari Studio Home Full Page](docs/screenshots/home-full.png)
+
+**Screen Size (`1440×900`):**
+![Zari Studio Home Screen Size](docs/screenshots/home-screen.png)
+
+---
+
+### 2. All Jewellery Catalog (`/products`)
+30-piece jewellery catalog featuring audience quick-tabs (`All`, `Women`, `Men`), keyword search, department/house/sort dropdowns, price filters, discount badges, and quick *Add to bag* actions.
+
+**Full Page (`1440×4451`):**
+![Zari Studio Catalog Full Page](docs/screenshots/catalog-full.png)
+
+**Screen Size (`1440×900`):**
+![Zari Studio Catalog Screen Size](docs/screenshots/catalog-screen.png)
+
+---
+
+### 3. Product Detail with Finish & Size Variants (`/product/aqua-ring`)
+Interactive finish swatch selector (*Silver plate* / *Gold plate*), ring size picker (`12`, `14`, `16`, `18`), transparent metal & micron-plating specs, 7-day return policy, reviews, and *More in Rings* / *Similar products* grids.
+
+**Full Page (`1440×4106`):**
+![Zari Studio Product Detail Full Page](docs/screenshots/product-detail.png)
+
+**Screen Size (`1440×900`):**
+![Zari Studio Product Detail Screen Size](docs/screenshots/product-detail-screen.png)
+
+---
+
+### 4. Curated Collections (`/collections`)
+Curated jewellery edits (*Wedding guest*, *Daily gold plate*, etc.) organized for occasion-based browsing.
+
+**Full Page (`1440×1559`):**
+![Zari Studio Collections Full Page](docs/screenshots/collections-full.png)
+
+**Screen Size (`1440×900`):**
+![Zari Studio Collections Screen Size](docs/screenshots/collections-screen.png)
+
+---
+
+### 5. Admin Dashboard (`/admin`)
+Store KPIs (revenue, orders, pending orders, customers, inquiries, reviews), recent order tracker, and full CMS sidebar.
+
+**Screen Size (`1440×900`):**
 ![Zari Studio Admin Dashboard](docs/screenshots/admin-dashboard.png)
 
-### Full-Page Previews
+---
 
-<details>
-<summary><strong>Click to view full-page Home, All Jewellery Catalog, Product Detail & Collections screenshots</strong></summary>
+### 6. Admin Product Management (`/admin/products`)
+Manage plated-jewellery SKUs, variant pricing, stock levels, categories, and discounts from one centralized table.
 
-#### Full Home Page (Editorial Hero, Category Bubbles, Women/Men Splits, Bestsellers, Shop the Look, Offers)
-![Zari Studio Full Home](docs/screenshots/home-full.png)
+**Full Page (`1440×1171`):**
+![Zari Studio Admin Products Full Page](docs/screenshots/admin-products-full.png)
 
-#### All Jewellery Catalog (30 Pieces)
-![Zari Studio Full Catalog](docs/screenshots/catalog-full.png)
-
-#### Product Detail with Finish & Size Variants (`/product/aqua-ring`)
-![Zari Studio Product Detail](docs/screenshots/product-detail.png)
-
-#### Curated Collections (`/collections`)
-![Zari Studio Collections](docs/screenshots/collections-full.png)
-
-</details>
+**Screen Size (`1440×900`):**
+![Zari Studio Admin Products Screen Size](docs/screenshots/admin-products-screen.png)
 
 ---
 
 ## Key Features
 
-- **Jewellery-Specific Merchandising:**
-  - Transparent plating disclosures (18k gold plate & rhodium silver plate on brass)
-  - Finish swatches & ring/bangle size selectors on product detail pages
-  - Women / Men department splits, "Shop the look" gallery, offers strip, and "As worn" showcase
-- **Checkout & Order Management:**
-  - Free shipping over ₹1,999 (₹99 standard)
-  - Supports **Cash on Delivery (COD)**, **UPI**, and **Bank Transfer**
-  - Built-in **WhatsApp order button** pre-filled with order summary for quick customer communication
-- **Full Admin CMS (`/admin`):**
-  - **Settings:** Store name, contact details, WhatsApp number, shipping rules, UPI, and bank details
-  - **Catalog & Orders:** Finish/size variants, product imagery, stock control, order status & tracking, coupons, reviews, pages, banners, and shop inquiries
+- **Jewellery-Specific Merchandising:** Transparent plating disclosures (18k gold plate & rhodium silver plate on brass), finish swatches, ring/bangle size selectors, Women/Men splits, and "Shop the look" galleries.
+- **Checkout & Order Management:** Free shipping over ₹1,999 (₹99 standard), supports **Cash on Delivery (COD)**, **UPI**, and **Bank Transfer**, plus a pre-filled **WhatsApp order button** for fast customer support.
+- **Full Admin CMS (`/admin`):** Manage store settings (WhatsApp, shipping, UPI, bank details), finish/size variants, imagery, stock, order tracking, coupons, reviews, pages, banners, and shop inquiries.
 
 ---
 
