@@ -10,89 +10,60 @@
 
 ---
 
-## Page-by-Page Visual Walkthrough (Full Page & Screen Size — Side by Side)
+## Screenshots Showcase
 
-> Click any preview below to view the full-resolution `1440px` PNG.
+> Click any thumbnail to open the full-resolution `1440px` screenshot.
 
-### 1. Storefront Home (`/`)
-Editorial jewellery hero with collage imagery, category bubble shortcuts, Women/Men audience splits, bestsellers & new arrivals carousels, *Shop the look* editorial cards, *On offer* grid with `PLATE10` promo ticker, *As worn* gallery, and verified buyer reviews.
+### 1. Full-Page Previews (All Pages Side by Side)
 
 <table>
   <tr>
-    <th align="center">Full Page (1440×6397)</th>
-    <th align="center">Screen Size (1440×900)</th>
+    <th align="center">Home (1440×6397)</th>
+    <th align="center">Catalog (1440×4451)</th>
+    <th align="center">Product Detail (1440×4106)</th>
+    <th align="center">Collections (1440×1559)</th>
+    <th align="center">Admin Products (1440×1171)</th>
   </tr>
   <tr>
-    <td align="center" valign="top"><img src="docs/screenshots/home-full.png" alt="Zari Studio Home Full Page" width="220" /></td>
-    <td align="center" valign="top"><img src="docs/screenshots/home-screen.png" alt="Zari Studio Home Screen Size" width="420" /></td>
+    <td align="center" valign="top"><img src="docs/screenshots/home-full.png" alt="Zari Studio Home Full Page" width="175" /></td>
+    <td align="center" valign="top"><img src="docs/screenshots/catalog-full.png" alt="Zari Studio Catalog Full Page" width="175" /></td>
+    <td align="center" valign="top"><img src="docs/screenshots/product-detail.png" alt="Zari Studio Product Detail Full Page" width="175" /></td>
+    <td align="center" valign="top"><img src="docs/screenshots/collections-full.png" alt="Zari Studio Collections Full Page" width="175" /></td>
+    <td align="center" valign="top"><img src="docs/screenshots/admin-products-full.png" alt="Zari Studio Admin Products Full Page" width="175" /></td>
   </tr>
 </table>
 
----
-
-### 2. All Jewellery Catalog (`/products`)
-30-piece jewellery catalog featuring audience quick-tabs (`All`, `Women`, `Men`), keyword search, department/house/sort dropdowns, price filters, discount badges, and quick *Add to bag* actions.
+### 2. Screen-Size Previews (`1440×900`)
 
 <table>
   <tr>
-    <th align="center">Full Page (1440×4451)</th>
-    <th align="center">Screen Size (1440×900)</th>
+    <th align="center">Storefront Home (<code>/</code>)</th>
+    <th align="center">All Jewellery (<code>/products</code>)</th>
+    <th align="center">Product Detail (<code>/product/...</code>)</th>
   </tr>
   <tr>
-    <td align="center" valign="top"><img src="docs/screenshots/catalog-full.png" alt="Zari Studio Catalog Full Page" width="220" /></td>
-    <td align="center" valign="top"><img src="docs/screenshots/catalog-screen.png" alt="Zari Studio Catalog Screen Size" width="420" /></td>
-  </tr>
-</table>
-
----
-
-### 3. Product Detail with Finish & Size Variants (`/product/aqua-ring`)
-Interactive finish swatch selector (*Silver plate* / *Gold plate*), ring size picker (`12`, `14`, `16`, `18`), transparent metal & micron-plating specs, 7-day return policy, reviews, and *More in Rings* / *Similar products* grids.
-
-<table>
-  <tr>
-    <th align="center">Full Page (1440×4106)</th>
-    <th align="center">Screen Size (1440×900)</th>
+    <td align="center" valign="top"><img src="docs/screenshots/home-screen.png" alt="Zari Studio Home Screen" width="280" /></td>
+    <td align="center" valign="top"><img src="docs/screenshots/catalog-screen.png" alt="Zari Studio Catalog Screen" width="280" /></td>
+    <td align="center" valign="top"><img src="docs/screenshots/product-detail-screen.png" alt="Zari Studio Product Detail Screen" width="280" /></td>
   </tr>
   <tr>
-    <td align="center" valign="top"><img src="docs/screenshots/product-detail.png" alt="Zari Studio Product Detail Full Page" width="220" /></td>
-    <td align="center" valign="top"><img src="docs/screenshots/product-detail-screen.png" alt="Zari Studio Product Detail Screen Size" width="420" /></td>
-  </tr>
-</table>
-
----
-
-### 4. Curated Collections (`/collections`)
-Curated jewellery edits (*Wedding guest*, *Daily gold plate*, etc.) organized for occasion-based browsing.
-
-<table>
-  <tr>
-    <th align="center">Full Page (1440×1559)</th>
-    <th align="center">Screen Size (1440×900)</th>
+    <th align="center">Collections (<code>/collections</code>)</th>
+    <th align="center">Admin Dashboard (<code>/admin</code>)</th>
+    <th align="center">Admin Products (<code>/admin/products</code>)</th>
   </tr>
   <tr>
-    <td align="center" valign="top"><img src="docs/screenshots/collections-full.png" alt="Zari Studio Collections Full Page" width="280" /></td>
-    <td align="center" valign="top"><img src="docs/screenshots/collections-screen.png" alt="Zari Studio Collections Screen Size" width="420" /></td>
-  </tr>
-</table>
-
----
-
-### 5. Admin Panel (`/admin` & `/admin/products`)
-Store KPIs (revenue, orders, pending orders, customers, inquiries, reviews), recent order tracker, and centralized SKU/variant inventory table.
-
-<table>
-  <tr>
-    <th align="center">Admin Dashboard (1440×900)</th>
-    <th align="center">Admin Products Full (1440×1171)</th>
-    <th align="center">Admin Products Screen (1440×900)</th>
-  </tr>
-  <tr>
-    <td align="center" valign="top"><img src="docs/screenshots/admin-dashboard.png" alt="Zari Studio Admin Dashboard" width="280" /></td>
-    <td align="center" valign="top"><img src="docs/screenshots/admin-products-full.png" alt="Zari Studio Admin Products Full" width="240" /></td>
+    <td align="center" valign="top"><img src="docs/screenshots/collections-screen.png" alt="Zari Studio Collections Screen" width="280" /></td>
+    <td align="center" valign="top"><img src="docs/screenshots/admin-dashboard.png" alt="Zari Studio Admin Dashboard Screen" width="280" /></td>
     <td align="center" valign="top"><img src="docs/screenshots/admin-products-screen.png" alt="Zari Studio Admin Products Screen" width="280" /></td>
   </tr>
 </table>
+
+### Page Breakdown
+- **Home (`/`):** Editorial jewellery hero with collage imagery, category bubble shortcuts, Women/Men audience splits, bestsellers & new arrivals carousels, *Shop the look* editorial cards, *On offer* grid with `PLATE10` ticker, *As worn* gallery, and verified buyer reviews.
+- **Catalog (`/products`):** 30-piece jewellery catalog with audience quick-tabs (`All`, `Women`, `Men`), keyword search, department/house/sort dropdowns, price filters, discount badges, and *Add to bag* actions.
+- **Product Detail (`/product/{slug}`):** Interactive finish swatch selector (*Silver plate* / *Gold plate*), ring size picker (`12`–`18`), transparent metal & micron-plating specs, 7-day return policy, reviews, and *Similar products* grids.
+- **Collections (`/collections`):** Curated jewellery edits (*Wedding guest*, *Daily gold plate*, etc.) organized for occasion-based browsing.
+- **Admin Dashboard & Products (`/admin`, `/admin/products`):** Store KPIs, recent order tracker, and centralized SKU/variant inventory management.
 
 ---
 
